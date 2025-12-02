@@ -1,0 +1,13 @@
+cat > .gitignore <<'EOF'
+# environment variables
+.env
+
+# dependencies
+node_modules/
+
+# optional: log, OS files, editor files
+npm-debug.log
+yarn-error.log
+.DS_Store
+.vscode/
+EOF
